@@ -9,7 +9,6 @@
 </p>
 
 <a href="https://valdemird.com" target="_blank"><img src="https://img.shields.io/badge/Blog-valdemird.com-7AA2F7?style=flat-square&logo=rss&logoColor=white&labelColor=1a1b27" alt="Blog" /></a>
-<a href="https://www.linkedin.com/in/sebastiancaja" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=1a1b27" alt="LinkedIn" /></a>
 <a href="https://x.com/sebcastano" target="_blank"><img src="https://img.shields.io/badge/X-@sebcastano-0d1117?style=flat-square&logo=x&logoColor=white&labelColor=1a1b27" alt="X" /></a>
 <a href="mailto:sebastiancj@hotmail.com"><img src="https://img.shields.io/badge/Email-Reach_out-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=1a1b27" alt="Email" /></a>
 
