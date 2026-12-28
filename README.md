@@ -1,24 +1,22 @@
 <div align="center">
 
 <a href="https://valdemird.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1400&color=7AA2F7&center=true&vCenter=true&width=600&height=46&lines=Sebasti%C3%A1n+Casta%C3%B1o;Senior+Fullstack+Engineer;I+build+to+learn%2C+then+I+write+about+it" alt="Sebastián Castaño — Senior Fullstack Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1400&color=7AA2F7&center=true&vCenter=true&width=600&height=46&lines=valdemird;Senior+Fullstack+Engineer;I+build+to+learn%2C+then+I+write+about+it" alt="valdemird — Senior Fullstack Engineer" />
 </a>
 
 <p>
-  <sub>Web · Mobile · Game · Local AI &nbsp;|&nbsp; Gorilla Logic &nbsp;·&nbsp; Cali, Colombia 🇨🇴</sub>
+  <sub>Web · Mobile · Game · Local AI &nbsp;|&nbsp; Cali, Colombia 🇨🇴</sub>
 </p>
 
 <a href="https://valdemird.com" target="_blank"><img src="https://img.shields.io/badge/Blog-valdemird.com-7AA2F7?style=flat-square&logo=rss&logoColor=white&labelColor=1a1b27" alt="Blog" /></a>
-<a href="https://x.com/sebcastano" target="_blank"><img src="https://img.shields.io/badge/X-@sebcastano-0d1117?style=flat-square&logo=x&logoColor=white&labelColor=1a1b27" alt="X" /></a>
-<a href="mailto:sebastiancj@hotmail.com"><img src="https://img.shields.io/badge/Email-Reach_out-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=1a1b27" alt="Email" /></a>
 
 </div>
 
 ---
 
-### Hi, I'm Sebastián
+### Hi, I'm valdemird
 
-Senior fullstack engineer at **Gorilla Logic**, based in Cali, Colombia. I build across web, mobile and games — and I write about what I learn along the way at **[valdemird.com](https://valdemird.com)**.
+Senior fullstack engineer based in Cali, Colombia. I build across web, mobile and games — and I write about what I learn along the way at **[valdemird.com](https://valdemird.com)**.
 
 Lately I'm focused on **AI-assisted development** (Claude Code, spec-driven workflows), **testing as a control surface**, and **local generative AI** — training and orchestrating diffusion models to produce game assets on my own hardware.
 
