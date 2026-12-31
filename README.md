@@ -27,11 +27,11 @@ Lately I'm focused on **AI-assisted development** (Claude Code, spec-driven work
 I publish essays on craft, AI-assisted engineering and game feel. Latest from [valdemird.com](https://valdemird.com):
 
 <!-- BLOG-POST-LIST:START -->
+- **[Local LLMs on 16 GB of VRAM: I tested eleven with OpenCode](https://valdemird.com/blog/local-llms-16gb-vram/)** — <sub>Dec 2026</sub>
 - **[Wildlife that isn&#39;t an enemy: making a game feel alive](https://valdemird.com/blog/ambient-wildlife-in-games/)** — <sub>Dec 2026</sub>
 - **[Procedural levels: how to know a jump is possible](https://valdemird.com/blog/checking-jumps-in-generated-levels/)** — <sub>Dec 2026</sub>
 - **[Double jump: why I punish one press too many](https://valdemird.com/blog/failed-double-jump-penalty/)** — <sub>Dec 2026</sub>
-- **[Metroidvania design: why a pit is really a lock](https://valdemird.com/blog/metroidvania-ability-gating/)** — <sub>Dec 2026</sub>
-- **[2D parallax: how a flat background gets its depth](https://valdemird.com/blog/parallax-depth-in-pixel-art/)** — <sub>Dec 2026</sub><!-- BLOG-POST-LIST:END -->
+- **[Metroidvania design: why a pit is really a lock](https://valdemird.com/blog/metroidvania-ability-gating/)** — <sub>Dec 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <sub>→ Read everything at **[valdemird.com](https://valdemird.com)**</sub>
 
